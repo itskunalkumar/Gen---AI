@@ -1,0 +1,5 @@
+streamlit
+fastmcp==4.2.1
+python-dotenv
+langchain
+langchain-ollama
